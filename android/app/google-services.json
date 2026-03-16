@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1097522051522",
+    "project_id": "product-ordering-app-e2c87",
+    "storage_bucket": "product-ordering-app-e2c87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097522051522:android:48e61641df976861e8be5b",
+        "android_client_info": {
+          "package_name": "com.akhalek.product_ordering_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCP6ro6TY8tqICSqkN-8DFuM-_KXQx2jA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
